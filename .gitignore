@@ -1,0 +1,7 @@
+node_modules/
+frontend/dist/
+npm-debug.log*
+.DS_Store
+.vscode/
+.idea/
+# NOTE: .env is intentionally committed (assignment requirement - local MongoDB only, no secrets)
